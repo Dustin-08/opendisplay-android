@@ -1,18 +1,20 @@
 # OpenDisplay Android Receiver
 
-![CI](https://github.com/Dustin-08/opendisplay-android/actions/workflows/ci.yml/badge.svg)
+A free, wireless alternative to Sidecar — turns an Android tablet into an
+extra Mac display (mirror → touch control → extended display), using the
+[OpenDisplay](https://github.com/peetzweg/opendisplay) wire protocol so the
+Mac-side app needs **zero modification**.
 
-A personal, free, wireless alternative to Sidecar — turns an Android tablet
-into an extra Mac display (mirror → touch control → true extended display),
-using the [OpenDisplay](https://github.com/peetzweg/opendisplay) wire
-protocol so the Mac-side app needs **zero modification**.
+**Status:** Working on real hardware (MacBook Pro M4 + Galaxy Tab S8, same
+Wi-Fi network): mirror, touch control, and extended display all work. See
+[`docs/ROADMAP.md`](docs/ROADMAP.md) for remaining polish items.
 
-Status: **early scaffold, untested on real hardware.** See
-[`docs/ROADMAP.md`](docs/ROADMAP.md) for exactly where things stand.
+**Distribution:** No prebuilt APK or release yet — build from source and
+install on your own device (see [Building](#building)). Tested only on the
+hardware above.
 
-Personal project, not distributed — built for one MacBook Pro (M4) and one
-Galaxy Tab S8 on the same Wi-Fi network. No App Store, no signing, no
-external users to support.
+> This is an independent client and is not affiliated with
+> [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay).
 
 ## Why this exists
 
@@ -23,20 +25,10 @@ Android tablet: it reuses the Mac-side app from
 all already solved there) and adds a new client that speaks the same wire
 protocol from the Android side.
 
-## Repo layout
-
-```
-app/                     Android app module (single activity for now)
-docs/
-  ARCHITECTURE.md        System diagram, why plain TCP over WebRTC
-  PROTOCOL_NOTES.md       What's implemented vs. stubbed, implementation log
-  ROADMAP.md             Staged checklist: mirror → touch → extended display
-CHANGELOG.md
-```
-
 ## Requirements
 
 - Android Studio (recent stable)
+- An Android tablet (developed on Galaxy Tab S8)
 - A Mac running the OpenDisplay Mac app (build separately from
   [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay))
 - Both devices on the same Wi-Fi network
@@ -50,6 +42,17 @@ CHANGELOG.md
 4. Watch `adb logcat` filtered to tag `OpenDisplayReceiver` for connection
    and decoder status.
 
+## Repo layout
+
+```
+app/                     Android app module (single activity for now)
+docs/
+  ARCHITECTURE.md        System diagram, why plain TCP over WebRTC
+  PROTOCOL_NOTES.md      What's implemented vs. stubbed, implementation log
+  ROADMAP.md             Staged checklist: mirror → touch → extended display
+CHANGELOG.md
+```
+
 ## Where to start reading the code
 
 Everything lives in `MainActivity.kt` for now (deliberately — see
@@ -59,9 +62,9 @@ control-message handling → video decode → touch capture.
 
 ## Contributing
 
-Branch naming, commit message format (Conventional Commits), PR rules, and
-the CI gate are in [`CONTRIBUTING.md`](CONTRIBUTING.md). Solo project, but
-following it anyway keeps history readable.
+Issues and PRs are welcome. Branch naming, commit message format
+(Conventional Commits), and PR rules are in
+[`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## License
 
