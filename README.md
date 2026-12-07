@@ -5,7 +5,7 @@ extra Mac display (mirror → touch control → extended display), using the
 [OpenDisplay](https://github.com/peetzweg/opendisplay) wire protocol so the
 Mac-side app needs **zero modification**.
 
-**Status:** Working on real hardware (MacBook Pro M4 + Galaxy Tab S8, same
+**Status:** Working on real hardware (MacBook Pro M4 + Galaxy Tab S8 Ultra, same
 Wi-Fi network): mirror, touch control, and extended display all work. See
 [`docs/ROADMAP.md`](docs/ROADMAP.md) for remaining polish items.
 
