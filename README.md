@@ -5,9 +5,9 @@ extra Mac display (mirror → touch control → extended display), using the
 [OpenDisplay](https://github.com/peetzweg/opendisplay) wire protocol so the
 Mac-side app needs **zero modification**.
 
-**Status:** Working on real hardware (MacBook Pro M4 + Galaxy Tab S8 Ultra, same
-Wi-Fi network): mirror, touch control, and extended display all work. See
-[`docs/ROADMAP.md`](docs/ROADMAP.md) for remaining polish items.
+**Status:** Working on real hardware (MacBook Pro M4 + Galaxy Tab S8 Ultra
+[SM-X900], same Wi-Fi network): mirror, touch control, and extended display
+all work. See [`docs/ROADMAP.md`](docs/ROADMAP.md) for remaining polish items.
 
 **Distribution:** No prebuilt APK or release yet — build from source and
 install on your own device (see [Building](#building)). Tested only on the
@@ -15,6 +15,21 @@ hardware above.
 
 > This is an independent client and is not affiliated with
 > [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay).
+
+## Screenshots
+
+Galaxy Tab S8 Ultra (SM-X900) connected to a MacBook Pro over Wi-Fi, Extend mode.
+
+| 1. Tablet detected by the Mac app | 2. Recognized as an extra display in macOS |
+| --- | --- |
+| ![Device detected](docs/images/01-device-detected.jpeg) | ![Display settings](docs/images/02-display-settings.jpeg) |
+
+**3. Running on the real tablet**
+
+![Tablet showing the extended Mac display](docs/images/03-tablet-extended.jpeg)
+
+The Mac-side app in these screenshots is the unmodified
+[peetzweg/opendisplay](https://github.com/peetzweg/opendisplay).
 
 ## Why this exists
 
@@ -28,7 +43,7 @@ protocol from the Android side.
 ## Requirements
 
 - Android Studio (recent stable)
-- An Android tablet (developed on Galaxy Tab S8)
+- An Android tablet (developed on Galaxy Tab S8 Ultra)
 - A Mac running the OpenDisplay Mac app (build separately from
   [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay))
 - Both devices on the same Wi-Fi network
