@@ -1,4 +1,8 @@
-# OpenDisplay Android Receiver
+<p align="center">
+  <img src="docs/images/icon.png" alt="OpenDisplay Android Receiver icon" width="128">
+</p>
+
+<h1 align="center">OpenDisplay Android Receiver</h1>
 
 A free, wireless alternative to Sidecar — turns an Android tablet into an
 extra Mac display (mirror → touch control → extended display), using the
